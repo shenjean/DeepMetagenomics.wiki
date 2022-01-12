@@ -1,4 +1,4 @@
-# MarRef
+# MarRef 1.6
 
 [MarRef](https://mmp2.sfb.uit.no/marref/) contains 1,271 complete marine genomes with species assignments
 
