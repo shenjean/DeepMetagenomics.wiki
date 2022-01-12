@@ -15,3 +15,5 @@ wget https://data.gtdb.ecogenomic.org/releases/release202/202.0/auxillary_files/
 wget https://data.gtdb.ecogenomic.org/releases/release202/202.0/genomic_files_reps/gtdb_genomes_reps_r202.tar.gz
 ```
 
+Assign labels to each species in `sp_clusters_r202.tsv`
+
