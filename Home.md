@@ -1,1 +1,1 @@
-Welcome to the DeepMicrobes wiki!
+Welcome to the DeepMetagenomics wiki!
